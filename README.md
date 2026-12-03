@@ -1,3 +1,7 @@
+[![make.fun competition](https://make.fun/c/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/badge)](https://make.fun/c/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![make.fun rank](https://make.fun/c/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/rank-badge)](https://make.fun/c/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![make.fun reward](https://make.fun/c/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/reward-badge)](https://make.fun/c/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+
 # SPLIT CARGO — cut words in two, feed two needs
 
 **Word surgery + logistics: cut 12 compound words into two real words each, route every half to the need it feeds, 3 decks, 180 seconds, 3 spills and the round is over.**
